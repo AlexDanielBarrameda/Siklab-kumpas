@@ -39,3 +39,6 @@ flutter_app/.flutter-plugins-dependencies
 secrets/
 
 graphify-out/
+
+# Personal Claude Code settings (the project skills in .claude/skills/ are shared)
+**/.claude/settings.local.json
